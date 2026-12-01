@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name: ** | R SARAN | **Reg. No.: ** | 26004406 |
+| Name: | R SARAN | Reg. No.: | 26004406 |
 |---|---|---|---|
-| **Date: ** | 24-11-2026 | **Batch / Section: ** | 26ODJ135 |
+| Date: | 24-11-2026 | Batch / Section: | 26ODJ135 |
 
 ---
 
